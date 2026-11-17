@@ -66,41 +66,7 @@
 				<h1 id="page-name" class="name">NING XU</h1>
 
 				<div class="text">
-				<p>👋 Hoi! Ik ben Ning (uitgesproken zoals in "Good Eve-<b>ning</b>"). Ik ben immigrant en moeder. Ik denk in een mix van Engels en Nederlands, terwijl mijn moedertalen het <a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou-dialect</a> en <a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarijn-Chinees</a> zijn. Ik ben altijd wel ergens over aan het nadenken, en soms doe ik dat terwijl ik shuffle dance. Ik ben lang een hard persoon geweest, maar ik oefen om opener en zachter te zijn. Ergens daarnaast heb ik ook <a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">producten en teams gebouwd</a> in verschillende sectoren en culturen. Tegenwoordig verken ik de raakvlakken tussen taal en identiteit.</p>
-				</div>
-			</section>
-
-			<section id="tinkering" class="projects" aria-labelledby="tinkering-title">
-				<div class="section-heading">
-					<h2 id="tinkering-title">Experimenteren</h2>
-				</div>
-
-				<div class="project-grid project-grid--tinkering">
-					<div class="project-card tinkering-card project-card--coming">
-						<span class="tinkering-card-art">
-							<span class="tinkering-card-contact-details">
-								<span class="tinkering-card-contact-title">Neem contact op</span>
-								<span>instagram:</span>
-								<span>ningxxudotcom</span>
-								<span>whatsapp:</span>
-								<span>+31(0)639848055</span>
-								<span>wechat:</span>
-								<span>ningxxu_helanyuke</span>
-							</span>
-							<img src="../img/avatar-tinkering.png" alt="">
-						</span>
-						<div class="tinkering-card-copy">
-							<div class="tinkering-card-heading">
-								<span class="project-title">Woorden &amp; Thuishoren</span>
-							</div>
-							<span class="tinkering-card-details">
-								<span class="tinkering-card-status">In ontwikkeling:</span>
-								<span>🥭 <b>Workshops over eten &amp; taal</b>: volg woorden zoals “mango/芒果”, “金桔/kumquat” terwijl eten tussen plekken, talen en culturen reist</span>
-								<span>🧭 <b>Onderzoek naar migratie &amp; identiteit</b>: verken hoe taal, ergens bij horen, discriminatie en het gezinsleven de ervaringen van immigranten vormen</span>
-								<span>🌱 <b>Nederlandse les in het Chinees</b>: leer Nederlands begrijpen en voel je op je gemak om het in het dagelijks leven te gebruiken</span>
-							</span>
-						</div>
-					</div>
+				<p>👋 Hoi! Ik ben Ning (uitgesproken zoals in "Good Eve-<b>ning</b>"). Ik ben immigrant en moeder. Ik denk in een mix van Engels en Nederlands, terwijl mijn moedertalen het <a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou-dialect</a> en <a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarijn-Chinees</a> zijn. Ik dacht vaak na over de ruimte tussen mijn idealen en de systemen waarin ik leef, soms zelfs tijdens het shuffle-dansen. Onderweg heb ik in verschillende sectoren en culturen <a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">producten ontwikkeld en teams opgebouwd</a>. Tegenwoordig blijf ik spelen en experimenteren door te schrijven, te illustreren en dingen te maken.</p>
 				</div>
 			</section>
 
@@ -143,9 +109,9 @@
 				</div>
 			</section>
 
-			<section id="building" class="projects projects--writing" aria-labelledby="building-title">
+			<section id="making" class="projects projects--writing" aria-labelledby="making-title">
 				<div class="section-heading">
-					<h2 id="building-title">Creëren</h2>
+					<h2 id="making-title">Maken</h2>
 				</div>
 
 				<div class="project-grid project-grid--na2">
@@ -173,12 +139,15 @@
 					<li>
 						<a href="mailto:hello@ningxxu.com">hello@ningxxu.com</a>
 					</li>
+					<li>
+						<a href="https://www.instagram.com/ningxxudotcom/" target="_blank" rel="noreferrer">@ningxxudotcom <span aria-hidden="true">↗</span></a>
+					</li>
 				</ul>
 			</section>
 		</footer>
 
 		<script>
-			// Sticky reveal toggles for hover and touch. Contact hover also toggles the profile.
+				// Profile image reveal on hover and touch.
 			document.addEventListener('DOMContentLoaded', function() {
 				var logo = document.querySelector('.logo');
 				if (logo) {
@@ -190,22 +159,6 @@
 					logo.addEventListener('pointerdown', function(e) {
 						if (e.pointerType !== 'mouse') {
 							logo.classList.toggle('is-revealed');
-						}
-					});
-				}
-
-				var tinkeringArt = document.querySelector('.tinkering-card-art');
-				if (tinkeringArt) {
-					tinkeringArt.addEventListener('pointerenter', function(e) {
-						if (e.pointerType === 'mouse') {
-							tinkeringArt.classList.toggle('is-revealed');
-							if (logo) logo.classList.toggle('is-revealed');
-						}
-					});
-					tinkeringArt.addEventListener('pointerdown', function(e) {
-						if (e.pointerType !== 'mouse') {
-							tinkeringArt.classList.toggle('is-revealed');
-							if (logo) logo.classList.toggle('is-revealed');
 						}
 					});
 				}

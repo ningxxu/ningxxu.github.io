@@ -88,7 +88,10 @@ main {
     width: 220px;
     height: 220px;
     margin: 0;
-    background: url("./img/Ning_avatar.png") no-repeat left center / contain;
+    background-image: url("./img/Ning_avatar.png");
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: contain;
 }
 
 .logo.is-revealed {
@@ -140,10 +143,6 @@ b {
     scroll-margin-top: 1rem;
 }
 
-#tinkering {
-    margin-top: 2rem;
-}
-
 .principles {
     margin-bottom: 1.5rem;
 }
@@ -179,11 +178,6 @@ b {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
     width: calc(100% - 4px);
-}
-
-.project-grid--tinkering {
-    width: calc(100% - 4px);
-    margin-right: 0;
 }
 
 .principles-link {
@@ -248,170 +242,6 @@ b {
     background-color: #fffdf7;
     transform: translateY(-1px);
     outline: none;
-}
-
-.project-card--coming {
-    cursor: default;
-    opacity: 0.88;
-}
-
-.project-card--coming:hover {
-    transform: none;
-    background-color: #ffffff;
-}
-
-.tinkering-card {
-    display: block;
-    align-items: center;
-    min-height: 270px;
-    padding: 1.5rem 15.4rem 1.5rem 1.35rem;
-    overflow: visible;
-    border: 1px solid #303030;
-    border-radius: 8px;
-    background: var(--signal-teal-soft);
-}
-
-.tinkering-card.project-card--coming {
-    opacity: 1;
-}
-
-.tinkering-card.project-card--coming:hover {
-    background-color: var(--signal-teal-soft);
-}
-
-.tinkering-card-art {
-    position: absolute;
-    top: auto;
-    right: 0;
-    bottom: 0;
-    display: block;
-    width: 258px;
-    aspect-ratio: 1;
-    overflow: hidden;
-    border: 2px solid #303030;
-    border-radius: 50%;
-    background: #fdfcfb;
-    box-shadow: 5px 5px 0 var(--signal-teal-deep);
-    cursor: default;
-}
-
-.tinkering-card-art img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transition: opacity 180ms ease;
-}
-
-.tinkering-card-art::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background:
-        radial-gradient(circle at 66% 30%, #fdfcfb 0 9%, transparent 10%),
-        linear-gradient(135deg, #fdfcfb 0 50%, #b8eeee 50% 100%);
-    transition: opacity 180ms ease;
-}
-
-.tinkering-card-contact-details {
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    display: grid;
-    grid-template-rows: repeat(7, auto);
-    align-content: center;
-    justify-items: center;
-    gap: 0.08rem;
-    padding: 1.25rem;
-    font-family: "Roboto Mono", Helvetica, sans-serif;
-    font-size: clamp(0.6rem, 0.4rem + 0.62vw, 0.95rem);
-    font-weight: normal;
-    line-height: 1.25;
-    text-align: center;
-    color: #303030;
-    transition: opacity 180ms ease;
-}
-
-.tinkering-card-contact-details span {
-    display: block;
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-
-.tinkering-card-contact-title {
-    margin-bottom: 1.15rem;
-    font-family: "Bungee", sans-serif;
-    font-size: 1.16em;
-    line-height: 1;
-}
-
-.tinkering-card-contact-details span:nth-child(even) {
-    font-size: 0.9em;
-    color: var(--signal-teal-deep);
-}
-
-.tinkering-card-contact-details span:nth-child(odd):not(.tinkering-card-contact-title) {
-    margin-bottom: 0.2rem;
-}
-
-.tinkering-card-art.is-revealed img {
-    opacity: 1;
-}
-
-.tinkering-card-art.is-revealed::before,
-.tinkering-card-art.is-revealed .tinkering-card-contact-details {
-    opacity: 0;
-}
-
-.tinkering-card-copy {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: flex-start;
-    min-width: 0;
-    min-height: 218px;
-}
-
-.tinkering-card .project-title {
-    align-self: auto;
-    max-width: 390px;
-    margin-top: 0;
-    font-size: 1.42rem;
-    line-height: 1.1;
-    color: #303030;
-}
-
-.tinkering-card-heading {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.tinkering-card-status {
-	margin-top: 0;
-    font-size: 0.72rem;
-    line-height: 1.3;
-    color: #777;
-}
-
-:lang(nl) .tinkering-card .project-title {
-    font-size: 1.26rem;
-}
-
-.tinkering-card-details {
-    display: grid;
-    gap: 0.45rem;
-    margin-top: 1.6rem;
-    max-width: 390px;
-    font-size: 0.75rem;
-    line-height: 1.45;
-    color: #4f4f4f;
-}
-
-.tinkering-card-details span {
-    display: block;
 }
 
 .project-grid--na2 {
@@ -549,10 +379,6 @@ b {
     background: var(--project-aqua);
 }
 
-.project-card--coming .project-art {
-    background: var(--project-lavender);
-}
-
 .project-card--voice .project-art {
     background: var(--project-blue);
 }
@@ -596,16 +422,6 @@ b {
 .project-card:hover .project-title,
 .project-card:focus-visible .project-title {
     color: #575757;
-}
-
-.project-card--coming:not(.tinkering-card) .project-title,
-.project-card--coming:not(.tinkering-card):hover .project-title {
-    color: #303030;
-}
-
-.tinkering-card .project-title,
-.tinkering-card:hover .project-title {
-    color: #303030;
 }
 
 .external-mark {
@@ -1015,10 +831,17 @@ footer {
 }
 
 .links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
     margin: 0.5rem 0 0;
     padding: 0;
     list-style: none;
     font-size: 0.8em;
+}
+
+.links a span[aria-hidden="true"] {
+    font-size: 0.75em;
 }
 
 @media (max-width: 660px) {
@@ -1086,11 +909,6 @@ footer {
         width: calc(100% - 3px);
     }
 
-    .project-grid--tinkering {
-        width: calc(100% - 3px);
-        margin-right: 0;
-    }
-
     .project-grid--na2 {
         width: calc(100% - 3px);
     }
@@ -1120,43 +938,6 @@ footer {
         row-gap: 0;
         min-height: 126px;
         padding: 0.75rem;
-    }
-
-    .tinkering-card {
-        min-height: 250px;
-        padding: 1rem 11rem 1rem 0.95rem;
-    }
-
-    .tinkering-card-art {
-        top: auto;
-        right: 0;
-        bottom: 0;
-        width: 164px;
-        box-shadow: 3px 3px 0 var(--signal-teal-deep);
-    }
-
-    .tinkering-card-copy {
-        min-height: 218px;
-    }
-
-    .tinkering-card .project-title {
-        max-width: 100%;
-        margin-top: 0;
-        font-size: 0.9rem;
-        line-height: 1.12;
-        overflow-wrap: anywhere;
-    }
-
-    :lang(nl) .tinkering-card .project-title {
-        font-size: 0.84rem;
-    }
-
-    .tinkering-card-details {
-        gap: 0.35rem;
-        margin-top: 1.2rem;
-        max-width: 100%;
-        font-size: 0.62rem;
-        line-height: 1.38;
     }
 
     .na2-card {
@@ -1447,39 +1228,6 @@ footer {
         grid-template-columns: 1fr;
         grid-template-rows: 170px auto auto auto;
         min-height: 0;
-    }
-
-    .tinkering-card {
-        min-height: 220px;
-        padding: 0.9rem 9.25rem 0.85rem 0.85rem;
-    }
-
-    .tinkering-card-art {
-        top: auto;
-        right: 0;
-        bottom: 0;
-        width: 166px;
-        margin-bottom: 0;
-    }
-
-    .tinkering-card-copy {
-        min-height: 188px;
-    }
-
-    .tinkering-card .project-title {
-        margin-top: 0;
-        font-size: 0.82rem;
-    }
-
-    :lang(nl) .tinkering-card .project-title {
-        font-size: 0.78rem;
-    }
-
-    .tinkering-card-details {
-        gap: 0.24rem;
-        margin-top: 0.7rem;
-        font-size: 0.53rem;
-        line-height: 1.3;
     }
 
     .na2-card {

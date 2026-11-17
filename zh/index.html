@@ -66,41 +66,7 @@
 				<h1 id="page-name" class="name">NING XU</h1>
 
 				<div class="text">
-				<p>👋 你好！我是 Ning（发音就像英语 "Good Eve-<b>ning</b>" 里的 "ning"）。我是一名移民，也是一位母亲。我用英语和荷兰语交织思考，而我的母语是<a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">杭州话</a>和<a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">普通话</a>。我总是在琢磨些什么，有时会一边跳 shuffle dance 一边想。我曾经是一个很强硬的人，现在正在练习变得更开放、更柔软。与此同时，我也曾在不同的行业和文化环境中<a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">打造产品、组建团队</a>。这些天，我在探索语言与身份认同的交汇处。</p>
-				</div>
-			</section>
-
-			<section id="tinkering" class="projects" aria-labelledby="tinkering-title">
-				<div class="section-heading">
-					<h2 id="tinkering-title">探索</h2>
-				</div>
-
-				<div class="project-grid project-grid--tinkering">
-					<div class="project-card tinkering-card project-card--coming">
-						<span class="tinkering-card-art">
-							<span class="tinkering-card-contact-details">
-								<span class="tinkering-card-contact-title">联系我</span>
-								<span>instagram:</span>
-								<span>ningxxudotcom</span>
-								<span>whatsapp:</span>
-								<span>+31(0)639848055</span>
-								<span>微信:</span>
-								<span>ningxxu_helanyuke</span>
-							</span>
-							<img src="../img/avatar-tinkering.png" alt="">
-						</span>
-						<div class="tinkering-card-copy">
-							<div class="tinkering-card-heading">
-								<span class="project-title">流动的语言与归属感</span>
-							</div>
-							<span class="tinkering-card-details">
-								<span class="tinkering-card-status">筹备中：</span>
-								<span>🥭 <b>食物与语言工作坊</b>：追寻“mango/芒果”、“金桔/kumquat”这样的词语，看食物如何穿梭于不同地域、语言与文化之间</span>
-								<span>🧭 <b>移民与身份认同研究</b>：探索语言、归属感、歧视与家庭生活如何塑造移民的经历</span>
-								<span>🌱 <b>中文荷兰语课</b>：理解荷兰语，并自在地将它运用到日常生活中</span>
-							</span>
-						</div>
-					</div>
+				<p>👋 你好！我是 Ning（发音就像英语 "Good Eve-<b>ning</b>" 里的 "ning"）。我是一名移民，也是一位母亲。我用英语和荷兰语交织思考，而我的母语是<a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">杭州话</a>和<a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">普通话</a>。过去，我常常琢磨自己的理想与身处其中的系统之间的距离，有时还会一边跳 shuffle dance 一边思考。一路走来，我也在不同的行业和文化环境中<a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">打造产品、组建团队</a>。如今，我继续通过写作、插画和创作来摸索和尝试。</p>
 				</div>
 			</section>
 
@@ -143,9 +109,9 @@
 				</div>
 			</section>
 
-			<section id="building" class="projects projects--writing" aria-labelledby="building-title">
+			<section id="making" class="projects projects--writing" aria-labelledby="making-title">
 				<div class="section-heading">
-					<h2 id="building-title">创造</h2>
+					<h2 id="making-title">制作</h2>
 				</div>
 
 				<div class="project-grid project-grid--na2">
@@ -173,12 +139,15 @@
 					<li>
 						<a href="mailto:hello@ningxxu.com">hello@ningxxu.com</a>
 					</li>
+					<li>
+						<a href="https://www.instagram.com/ningxxudotcom/" target="_blank" rel="noreferrer">@ningxxudotcom <span aria-hidden="true">↗</span></a>
+					</li>
 				</ul>
 			</section>
 		</footer>
 
 		<script>
-			// Sticky reveal toggles for hover and touch. Contact hover also toggles the profile.
+				// Profile image reveal on hover and touch.
 			document.addEventListener('DOMContentLoaded', function() {
 				var logo = document.querySelector('.logo');
 				if (logo) {
@@ -190,22 +159,6 @@
 					logo.addEventListener('pointerdown', function(e) {
 						if (e.pointerType !== 'mouse') {
 							logo.classList.toggle('is-revealed');
-						}
-					});
-				}
-
-				var tinkeringArt = document.querySelector('.tinkering-card-art');
-				if (tinkeringArt) {
-					tinkeringArt.addEventListener('pointerenter', function(e) {
-						if (e.pointerType === 'mouse') {
-							tinkeringArt.classList.toggle('is-revealed');
-							if (logo) logo.classList.toggle('is-revealed');
-						}
-					});
-					tinkeringArt.addEventListener('pointerdown', function(e) {
-						if (e.pointerType !== 'mouse') {
-							tinkeringArt.classList.toggle('is-revealed');
-							if (logo) logo.classList.toggle('is-revealed');
 						}
 					});
 				}

@@ -57,7 +57,7 @@
 				<span aria-hidden="true">|</span>
 				<a href="./zh/index.html" lang="zh">ZH</a>
 			</nav>
-				<span class="logo" role="img" aria-label="Ning Xu avatar"></span>
+			<span class="logo" role="img" aria-label="Ning Xu avatar"></span>
 		</header>
 
 
@@ -66,42 +66,9 @@
 				<h1 id="page-name" class="name">NING XU</h1>
 
 				<div class="text">
-				<p>👋 Hi! I'm Ning (pronounced like in "Good Eve-<b>ning</b>"). I'm an immigrant and a mother. I think in a mix of English and Dutch, while my mother tongues are <a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou dialect</a> and <a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarin Chinese</a>. I’m always pondering something, and sometimes I ponder while shuffle dancing. I’ve been a tough person, but practicing being more open and soft. Somewhere alongside all this, I’ve also <a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">built products and teams</a> across different industries and cultures. These days, I’m exploring the intersections of language and identity.</p>
-				</div>
-			</section>
-
-			<section id="tinkering" class="projects" aria-labelledby="tinkering-title">
-				<div class="section-heading">
-					<h2 id="tinkering-title">Tinkering</h2>
+				<p>👋 Hi! I'm Ning (pronounced like in "Good Eve-<b>ning</b>"). I'm an immigrant and a mother. I think in a mix of English and Dutch, while my mother tongues are <a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou dialect</a> and <a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarin Chinese</a>. I often pondered the space between my ideals and the systems I live within, sometimes while shuffle dancing. Along the way, I also <a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">built products and teams</a> across different industries and cultures. These days, I continue to tinker and experiment through writing, illustrating, and making.</p>
 				</div>
 
-				<div class="project-grid project-grid--tinkering">
-					<div class="project-card tinkering-card project-card--coming">
-						<span class="tinkering-card-art">
-							<span class="tinkering-card-contact-details">
-								<span class="tinkering-card-contact-title">Get in touch</span>
-								<span>instagram:</span>
-								<span>ningxxudotcom</span>
-								<span>whatsapp:</span>
-								<span>+31(0)639848055</span>
-								<span>wechat:</span>
-								<span>ningxxu_helanyuke</span>
-							</span>
-							<img src="./img/avatar-tinkering.png" alt="">
-						</span>
-						<div class="tinkering-card-copy">
-							<div class="tinkering-card-heading">
-								<span class="project-title">Words &amp; Belonging</span>
-							</div>
-							<span class="tinkering-card-details">
-								<span class="tinkering-card-status">In the works:</span>
-								<span>🥭 <b>Food &amp; language workshops</b>: follow words such as “mango/芒果”, “金桔/kumquat” as food travels between places, languages, and cultures</span>
-								<span>🧭 <b>Migration &amp; identity research</b>: explore how language, belonging, discrimination, and family life shape immigrant experiences</span>
-								<span>🌱 <b>Dutch lessons in Chinese</b>: learn to understand Dutch and feel comfortable using it in everyday life</span>
-							</span>
-						</div>
-					</div>
-				</div>
 			</section>
 
 			<section id="writing" class="projects projects--writing" aria-labelledby="writing-title">
@@ -143,9 +110,9 @@
 				</div>
 			</section>
 
-			<section id="building" class="projects projects--writing" aria-labelledby="building-title">
+			<section id="making" class="projects projects--writing" aria-labelledby="making-title">
 				<div class="section-heading">
-					<h2 id="building-title">Building</h2>
+					<h2 id="making-title">Making</h2>
 				</div>
 
 				<div class="project-grid project-grid--na2">
@@ -173,15 +140,17 @@
 					<li>
 						<a href="mailto:hello@ningxxu.com">hello@ningxxu.com</a>
 					</li>
+					<li>
+						<a href="https://www.instagram.com/ningxxudotcom/" target="_blank" rel="noreferrer">@ningxxudotcom <span aria-hidden="true">↗</span></a>
+					</li>
 				</ul>
 			</section>
 		</footer>
 
 		<script>
-			// Sticky reveal toggles for hover and touch. Contact hover also toggles the profile.
+				// Profile image reveal on hover and touch.
 			document.addEventListener('DOMContentLoaded', function() {
 				var logo = document.querySelector('.logo');
-				var tinkeringArt = document.querySelector('.tinkering-card-art');
 				if (logo) {
 					logo.addEventListener('pointerenter', function(e) {
 						if (e.pointerType === 'mouse') {
@@ -191,21 +160,6 @@
 					logo.addEventListener('pointerdown', function(e) {
 						if (e.pointerType !== 'mouse') {
 							logo.classList.toggle('is-revealed');
-						}
-					});
-				}
-
-				if (tinkeringArt) {
-					tinkeringArt.addEventListener('pointerenter', function(e) {
-						if (e.pointerType === 'mouse') {
-							tinkeringArt.classList.toggle('is-revealed');
-							if (logo) logo.classList.toggle('is-revealed');
-						}
-					});
-					tinkeringArt.addEventListener('pointerdown', function(e) {
-						if (e.pointerType !== 'mouse') {
-							tinkeringArt.classList.toggle('is-revealed');
-							if (logo) logo.classList.toggle('is-revealed');
 						}
 					});
 				}
