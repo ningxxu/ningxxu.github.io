@@ -51,33 +51,6 @@ header {
     padding: 1.35rem 0 1em;
 }
 
-.language-switcher {
-    position: absolute;
-    top: 1.35rem;
-    right: 0;
-    display: flex;
-    align-items: center;
-    gap: 0.38rem;
-    font-size: 0.72rem;
-    line-height: 1;
-    white-space: nowrap;
-    color: #9a9a9a;
-}
-
-.language-switcher a {
-    color: #777777;
-}
-
-.language-switcher a:hover,
-.language-switcher a:active {
-    color: #00a9a9;
-}
-
-.language-switcher a[aria-current="page"] {
-    font-weight: bold;
-    color: #303030;
-}
-
 main {
     padding: 1em 0;
     background-color: #fdfcfb;
@@ -855,11 +828,6 @@ footer {
     header {
         padding-top: 1.25rem;
         padding-bottom: 0.65em;
-    }
-
-    .language-switcher {
-        top: 1.25rem;
-        font-size: 0.68rem;
     }
 
     .logo {
