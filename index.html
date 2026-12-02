@@ -57,45 +57,41 @@
 				<h1 id="page-name" class="name">NING XU</h1>
 
 				<div class="text">
-				<p>👋 Hi! I'm Ning (pronounced like in "Good Eve-<b>ning</b>"). I'm an immigrant and a mother. I think in a mix of English and Dutch, while my mother tongues are <a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou dialect</a> and <a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarin Chinese</a>. I often pondered the space between my ideals and the systems I live within, sometimes while shuffle dancing. Along the way, I also <a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">built products and teams</a> across different industries and cultures. These days, I continue to tinker and experiment through writing, illustrating, and making.</p>
+				<p>👋 Hi! I'm Ning (pronounced like in "Good Eve-<b>ning</b>"). I'm an immigrant and a mother. I think in a mix of English and Dutch, while my mother tongues are <a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou dialect</a> and <a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarin Chinese</a>. I often <button class="beliefs-trigger" type="button" aria-haspopup="dialog">pondered the space between</button> my ideals and the systems I live within, sometimes while shuffle dancing. Along the way, I also <a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">built products and teams</a> across different industries and cultures. These days, I continue to tinker and experiment through sharing, writing, illustrating, and making.</p>
 				</div>
 
 			</section>
 
 			<section id="writing" class="projects projects--writing" aria-labelledby="writing-title">
 				<div class="section-heading">
-					<h2 id="writing-title">Writing &amp; Illustrating</h2>
+					<h2 id="writing-title">Sharing</h2>
 				</div>
 
 				<div class="project-grid">
-					<a class="project-card project-card--dutch" href="./essays/how-i-learned-dutch.html">
+					<a class="project-card project-card--dutch project-card--without-type" href="./projects/how-i-learned-dutch.html">
 						<span class="project-art" aria-hidden="true">
 							<span class="speech speech-one">ik</span>
 							<span class="speech speech-two">zh</span>
 							<span class="speech speech-three">nl</span>
 							<span class="speech speech-four">我</span>
 						</span>
-						<span class="project-type">Essay</span>
 						<span class="project-title">How I Learned Dutch</span>
 						<span class="project-note">My Dutch learning journey, with notes for learning any new language</span>
 					</a>
+				</div>
+			</section>
 
-					<a class="project-card project-card--beliefs" href="./essays/beliefs.html">
-						<span class="project-art" aria-hidden="true">
-							<span class="view-mark view-mark-one"></span>
-							<span class="view-mark view-mark-two"></span>
-						</span>
-						<span class="project-type">Essay</span>
-						<span class="project-title">How I see the world</span>
-						<span class="project-note">What I believe, and how I make sense of systems</span>
-					</a>
+			<section class="projects projects--writing" aria-labelledby="writing-illustrating-title">
+				<div class="section-heading">
+					<h2 id="writing-illustrating-title">Writing &amp; Illustrating</h2>
+				</div>
 
-					<a class="project-card project-card--blogs" href="https://yetmoremusingsonidentity.substack.com/" target="_blank" rel="noreferrer">
+				<div class="project-grid">
+					<a class="project-card project-card--blogs project-card--without-type" href="https://yetmoremusingsonidentity.substack.com/" target="_blank" rel="noreferrer">
 						<span class="project-art" aria-hidden="true">
 							<span class="blog-bubble"></span>
 						</span>
-						<span class="project-meta"><span class="project-type">Blog</span><span class="external-mark" aria-hidden="true">↗</span></span>
-						<span class="project-title">Yet More Musings on Identity</span>
+						<span class="project-title">Yet More Musings on Identity <span class="project-title__external" aria-hidden="true">↗</span></span>
 						<span class="project-note">identity, belonging, multilingual parenting, cultural disassociation, pigeonholing (hokjesdenken)</span>
 					</a>
 				</div>
@@ -120,6 +116,29 @@
 				</div>
 			</section>
 		</main>
+
+		<dialog class="beliefs-dialog" aria-labelledby="beliefs-dialog-title">
+			<div class="beliefs-dialog__panel">
+				<form method="dialog" class="beliefs-dialog__header">
+					<h2 id="beliefs-dialog-title" class="beliefs-dialog__title">Notes on how I see the world</h2>
+					<button class="beliefs-dialog__close" type="submit" aria-label="Close beliefs">×</button>
+				</form>
+				<div class="beliefs-dialog__content">
+					<ul>
+						<li><strong>Life is about balance, and knowing what to leave out.</strong><p>I try to make room for what I value by letting go of what no longer belongs.</p></li>
+						<li><strong>No system can choose for us.</strong><p>I try to hold a long-term view, make the best call I can with what I know, and keep learning.</p></li>
+						<li><strong>Simple things deserve a place.</strong><p>Not everything needs to be bigger, smarter, faster, or more profitable to matter.</p></li>
+						<li><strong>Language shapes identity.</strong><p>Language is part of how we understand who we are, especially when we live between languages.</p></li>
+					</ul>
+					<h3 class="beliefs-dialog__section-title">Views that shaped me</h3>
+					<h3>The egg and the wall</h3>
+					<blockquote>
+						<p>If there is a hard, high wall and an egg that breaks against it, no matter how right the wall or how wrong the egg, I will stand on the side of the egg. Why? Because each of us is an egg, a unique soul enclosed in a fragile egg. Each of us is confronting a high wall. The high wall is the system which forces us to do the things we would not ordinarily see fit to do as individuals.</p>
+					</blockquote>
+					<p class="beliefs-dialog__attribution">— Haruki Murakami</p>
+				</div>
+			</div>
+		</dialog>
 
 		<hr>
 
@@ -151,6 +170,23 @@
 					logo.addEventListener('pointerdown', function(e) {
 						if (e.pointerType !== 'mouse') {
 							logo.classList.toggle('is-revealed');
+						}
+					});
+				}
+
+				var beliefsTrigger = document.querySelector('.beliefs-trigger');
+				var beliefsDialog = document.querySelector('.beliefs-dialog');
+				if (beliefsTrigger && beliefsDialog && typeof beliefsDialog.showModal === 'function') {
+					beliefsTrigger.addEventListener('click', function(event) {
+						event.preventDefault();
+						beliefsDialog.showModal();
+					});
+
+					beliefsDialog.addEventListener('click', function(event) {
+						var bounds = beliefsDialog.getBoundingClientRect();
+						var clickedBackdrop = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+						if (clickedBackdrop) {
+							beliefsDialog.close();
 						}
 					});
 				}

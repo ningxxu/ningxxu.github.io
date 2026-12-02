@@ -106,6 +106,176 @@ a:active {
     text-decoration: none;
 }
 
+.beliefs-trigger {
+    padding: 0;
+    border: 0;
+    color: var(--signal-teal);
+    font: inherit;
+    text-decoration: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.beliefs-trigger:hover,
+.beliefs-trigger:focus-visible {
+    color: #303030;
+}
+
+.beliefs-dialog {
+    width: min(100% - 2rem, 680px);
+    max-height: min(82vh, 760px);
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: 12px;
+    color: #575757;
+    background: transparent;
+    box-shadow: 0 1.25rem 4rem rgba(48, 48, 48, 0.18);
+}
+
+.beliefs-dialog::backdrop {
+    background: rgba(48, 48, 48, 0.27);
+    backdrop-filter: blur(3px);
+}
+
+.beliefs-dialog[open] {
+    animation: beliefs-dialog-in 300ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.beliefs-dialog__panel {
+    max-height: inherit;
+    overflow-y: auto;
+    padding: 1.65rem 2rem 2.1rem;
+    background: var(--cream);
+}
+
+.beliefs-dialog__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.8rem;
+}
+
+.beliefs-dialog__title {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding-right: 1rem;
+    font-family: "Bungee", sans-serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    line-height: 1.15;
+    color: #303030;
+}
+
+.beliefs-dialog__close {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid rgba(48, 48, 48, 0.35);
+    border-radius: 50%;
+    font: inherit;
+    font-size: 1.35rem;
+    line-height: 1;
+    color: #303030;
+    background: transparent;
+    cursor: pointer;
+}
+
+.beliefs-dialog__close:hover,
+.beliefs-dialog__close:focus-visible {
+    background: var(--signal-teal-soft);
+}
+
+.beliefs-dialog__content {
+    font-size: 0.88rem;
+    font-weight: lighter;
+    line-height: 1.8;
+}
+
+.beliefs-dialog__content h2,
+.beliefs-dialog__content h3 {
+    color: #303030;
+}
+
+.beliefs-dialog__content h2 {
+    margin: 0 0 2rem;
+    font-family: "Bungee", sans-serif;
+    font-size: 1.8rem;
+    line-height: 1.15;
+}
+
+.beliefs-dialog__content h3 {
+    margin: 2.5rem 0 0.8rem;
+    font-family: "Roboto Mono", Helvetica, sans-serif;
+    font-size: 1.18rem;
+    line-height: 1.35;
+}
+
+.beliefs-dialog__content .beliefs-dialog__section-title {
+    margin-bottom: 1.5rem;
+    font-family: "Bungee", sans-serif;
+    font-size: 1.35rem;
+    line-height: 1.15;
+}
+
+.beliefs-dialog__section-title + h3 {
+    margin-top: 0;
+}
+
+.beliefs-dialog__content ul {
+    margin: 0;
+    padding-left: 1.4rem;
+}
+
+.beliefs-dialog__content li {
+    margin-bottom: 1.6rem;
+    padding-left: 0.2rem;
+}
+
+.beliefs-dialog__content li::marker {
+    color: var(--signal-teal-deep);
+}
+
+.beliefs-dialog__content strong {
+    display: block;
+    color: #303030;
+}
+
+.beliefs-dialog__content li p {
+    margin: 0.35rem 0 0;
+}
+
+.beliefs-dialog__content blockquote {
+    margin: 1.5rem 0 0;
+    padding: 1rem 1.15rem;
+    border-left: 3px solid #303030;
+    background: #fffdf7;
+}
+
+.beliefs-dialog__content blockquote p,
+.beliefs-dialog__attribution {
+    margin: 0;
+}
+
+.beliefs-dialog__attribution {
+    margin-top: 0.65rem;
+    font-size: 0.78rem;
+}
+
+@keyframes beliefs-dialog-in {
+    from {
+        opacity: 0;
+        transform: scale(0.97) translateY(0.7rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
 b {
     font-weight: bold;
 }
@@ -215,6 +385,10 @@ b {
     background-color: #fffdf7;
     transform: translateY(-1px);
     outline: none;
+}
+
+.project-card--without-type {
+    grid-template-rows: 1fr auto;
 }
 
 .project-grid--na2 {
@@ -389,7 +563,14 @@ b {
     font-size: 1.42rem;
     line-height: 1.08;
     letter-spacing: 0;
-    color: #00cccc;
+    color: #303030;
+}
+
+.project-title__external {
+    display: inline-block;
+    margin-left: 0.08em;
+    font-size: 0.7em;
+    vertical-align: 0.22em;
 }
 
 .project-card:hover .project-title,
@@ -908,6 +1089,10 @@ footer {
         padding: 0.75rem;
     }
 
+    .project-card--without-type {
+        grid-template-rows: 1fr auto;
+    }
+
     .na2-card {
         min-height: 214px;
         padding: 1rem 0.95rem 1rem 12.5rem;
@@ -983,6 +1168,33 @@ footer {
     .project-status {
         margin-top: 0.4rem;
         font-size: 0.62rem;
+    }
+
+    .beliefs-dialog {
+        width: min(100% - 1.25rem, 680px);
+        max-height: 88vh;
+    }
+
+    .beliefs-dialog__panel {
+        padding: 1.3rem 1.45rem 1.65rem;
+    }
+
+    .beliefs-dialog__header {
+        margin-bottom: 1.35rem;
+    }
+
+    .beliefs-dialog__content {
+        font-size: 0.84rem;
+        line-height: 1.75;
+    }
+
+    .beliefs-dialog__content h2 {
+        margin-bottom: 1.6rem;
+        font-size: 1.45rem;
+    }
+
+    .beliefs-dialog__title {
+        font-size: 1.45rem;
     }
 
     .voice-home {
@@ -1189,6 +1401,12 @@ footer {
         font-size: 0.78rem;
     }
 
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .beliefs-dialog[open] {
+        animation: none;
+    }
 }
 
 @media (max-width: 360px) {
