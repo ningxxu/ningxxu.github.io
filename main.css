@@ -106,19 +106,25 @@ a:active {
     text-decoration: none;
 }
 
-.beliefs-trigger {
+.beliefs-trigger,
+.shuffle-trigger {
     padding: 0;
     border: 0;
-    color: var(--signal-teal);
+    border-bottom: 1px dotted currentColor;
+    color: var(--signal-teal-deep);
     font: inherit;
+    font-weight: inherit;
+    line-height: 1.2;
     text-decoration: none;
-    background: transparent;
+    background: var(--signal-teal-soft);
     cursor: pointer;
 }
 
 .beliefs-trigger:hover,
-.beliefs-trigger:focus-visible {
-    color: #303030;
+.beliefs-trigger:focus-visible,
+.shuffle-trigger:hover,
+.shuffle-trigger:focus-visible {
+    background: var(--writing-seafoam);
 }
 
 .beliefs-dialog {
@@ -321,6 +327,10 @@ b {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
     width: calc(100% - 4px);
+}
+
+.project-grid--personal {
+    gap: 1.75rem;
 }
 
 .principles-link {

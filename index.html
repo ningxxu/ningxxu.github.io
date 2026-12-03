@@ -57,49 +57,45 @@
 				<h1 id="page-name" class="name">NING XU</h1>
 
 				<div class="text">
-				<p>👋 Hi! I'm Ning (pronounced like in "Good Eve-<b>ning</b>"). I'm an immigrant and a mother. I think in a mix of English and Dutch, while my mother tongues are <a href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou dialect</a> and <a href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarin Chinese</a>. I often <button class="beliefs-trigger" type="button" aria-haspopup="dialog">pondered the space between</button> my ideals and the systems I live within, sometimes while shuffle dancing. Along the way, I also <a href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">built products and teams</a> across different industries and cultures. These days, I continue to tinker and experiment through sharing, writing, illustrating, and making.</p>
+				<p>👋 Hi! I'm Ning (pronounced like in "Good Eve-<b>ning</b>"). I'm an immigrant and a mother. I think in a mix of English and Dutch, while my mother tongues are <a class="intro-external-link" href="https://en.wikipedia.org/wiki/Hangzhou_dialect" target="_blank" rel="noreferrer">Hangzhou dialect</a> and <a class="intro-external-link" href="https://en.wikipedia.org/wiki/Mandarin_Chinese" target="_blank" rel="noreferrer">Mandarin Chinese</a>. Between my ideals and the systems I live within lies <button class="beliefs-trigger" type="button" aria-haspopup="dialog">a space I often ponder</button>, sometimes while <button class="shuffle-trigger" type="button" aria-haspopup="dialog">shuffle dancing</button>. Along the way, I also <a class="intro-external-link" href="https://www.linkedin.com/in/ningxxu/" target="_blank" rel="noreferrer">built products and teams</a> across different industries and cultures. These days, I continue to tinker and experiment through writing, illustrating, and making.</p>
 				</div>
 
 			</section>
 
-			<section id="writing" class="projects projects--writing" aria-labelledby="writing-title">
+			<section id="personal" class="projects projects--writing" aria-labelledby="personal-title">
 				<div class="section-heading">
-					<h2 id="writing-title">Sharing</h2>
+					<h2 id="personal-title">From Here</h2>
 				</div>
 
-				<div class="project-grid">
-					<a class="project-card project-card--dutch project-card--without-type" href="./projects/how-i-learned-dutch.html">
+				<div class="project-grid project-grid--personal">
+					<a class="project-card project-card--dutch" href="./projects/how-i-learned-dutch.html">
 						<span class="project-art" aria-hidden="true">
 							<span class="speech speech-one">ik</span>
 							<span class="speech speech-two">zh</span>
 							<span class="speech speech-three">nl</span>
 							<span class="speech speech-four">我</span>
 						</span>
+						<span class="project-type">Writing</span>
 						<span class="project-title">How I Learned Dutch</span>
 						<span class="project-note">My Dutch learning journey, with notes for learning any new language</span>
 					</a>
-				</div>
-			</section>
-
-			<section class="projects projects--writing" aria-labelledby="writing-illustrating-title">
-				<div class="section-heading">
-					<h2 id="writing-illustrating-title">Writing &amp; Illustrating</h2>
-				</div>
-
-				<div class="project-grid">
-					<a class="project-card project-card--blogs project-card--without-type" href="https://yetmoremusingsonidentity.substack.com/" target="_blank" rel="noreferrer">
+					<a class="project-card project-card--blogs" href="https://yetmoremusingsonidentity.substack.com/" target="_blank" rel="noreferrer">
 						<span class="project-art" aria-hidden="true">
 							<span class="blog-bubble"></span>
 						</span>
-						<span class="project-title">Yet More Musings on Identity <span class="project-title__external" aria-hidden="true">↗</span></span>
+						<span class="project-meta">
+							<span class="project-type">Writing</span>
+							<span class="external-mark" aria-hidden="true">↗</span>
+						</span>
+						<span class="project-title">Yet More Musings on Identity</span>
 						<span class="project-note">identity, belonging, multilingual parenting, cultural disassociation, pigeonholing (hokjesdenken)</span>
 					</a>
 				</div>
 			</section>
 
-			<section id="making" class="projects projects--writing" aria-labelledby="making-title">
+			<section id="elsewhere" class="projects projects--writing" aria-labelledby="elsewhere-title">
 				<div class="section-heading">
-					<h2 id="making-title">Making</h2>
+					<h2 id="elsewhere-title">Elsewhere</h2>
 				</div>
 
 				<div class="project-grid project-grid--na2">
@@ -140,6 +136,18 @@
 			</div>
 		</dialog>
 
+		<dialog class="beliefs-dialog shuffle-dialog" aria-labelledby="shuffle-dialog-title">
+			<div class="beliefs-dialog__panel">
+				<form method="dialog" class="beliefs-dialog__header">
+					<h2 id="shuffle-dialog-title" class="beliefs-dialog__title">Shuffle dancing</h2>
+					<button class="beliefs-dialog__close" type="submit" aria-label="Close shuffle dancing">×</button>
+				</form>
+				<div class="beliefs-dialog__content">
+					<p>Coming soon!</p>
+				</div>
+			</div>
+		</dialog>
+
 		<hr>
 
 		<footer>
@@ -174,22 +182,29 @@
 					});
 				}
 
-				var beliefsTrigger = document.querySelector('.beliefs-trigger');
-				var beliefsDialog = document.querySelector('.beliefs-dialog');
-				if (beliefsTrigger && beliefsDialog && typeof beliefsDialog.showModal === 'function') {
-					beliefsTrigger.addEventListener('click', function(event) {
+				function connectDialog(triggerSelector, dialogSelector) {
+					var trigger = document.querySelector(triggerSelector);
+					var dialog = document.querySelector(dialogSelector);
+					if (!trigger || !dialog || typeof dialog.showModal !== 'function') {
+						return;
+					}
+
+					trigger.addEventListener('click', function(event) {
 						event.preventDefault();
-						beliefsDialog.showModal();
+						dialog.showModal();
 					});
 
-					beliefsDialog.addEventListener('click', function(event) {
-						var bounds = beliefsDialog.getBoundingClientRect();
+					dialog.addEventListener('click', function(event) {
+						var bounds = dialog.getBoundingClientRect();
 						var clickedBackdrop = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
 						if (clickedBackdrop) {
-							beliefsDialog.close();
+							dialog.close();
 						}
 					});
 				}
+
+				connectDialog('.beliefs-trigger', '.beliefs-dialog:not(.shuffle-dialog)');
+				connectDialog('.shuffle-trigger', '.shuffle-dialog');
 			});
 		</script>
 
